@@ -1,6 +1,6 @@
 ![Mafioso.](https://file.garden/ajQmnKjXvCs7r10c/mafi.png)
 
-PLEASE read Rentry if u plan to int (or just get to know me), rec to use pc/laptop to view.
+Read Rentry if u plan to int (or just get to know me), rec to use pc/laptop to view.
 
 I like giving flowers to everyone as Winglet pony.
 
